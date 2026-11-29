@@ -1,11 +1,20 @@
 {% extends "base.peb" %}
-{% block main %}
+{% block home_nav %}
+<form action="/" method="get">
+    <button type="submit" class="top-btn" style="left: 4%; background: #353a52;">Home</button>
+    </form>
+    {% endblock %}
 
-<h1><img src="static/images/unileedslogo.jpg" alt="UniLeeds App Logo" class="logo-image"> Homepage</h1>
-    <p>Welcome to the homepage</p>
+{% block main %}
+    <h1>Welcome to the homepage</h1>
 
     <form action="/timetable" method="get">
     <button>Timetable</button>
+    </form>
+
+    <form action="/settings" method="get">
+    <button>Settings</button>
+    </form>
 
 
 {% endblock %}

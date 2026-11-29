@@ -1,5 +1,12 @@
 {% extends "base.peb" %}
 {% block title %}Timetable{% endblock %}
+
+{% block timetable_nav %}
+<form action="/timetable" method="get">
+    <button type="submit" class="top-btn" style="left: 36%; background: #353a52;">Timetable</button>
+    </form>
+    {% endblock %}
+
 {% block main %}
 
     <h1>Student Timetable</h1>

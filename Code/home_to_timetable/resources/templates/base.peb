@@ -7,8 +7,30 @@
     <title>{% block title %}Unileeds App Group 77{% endblock %}</title>
 </head>
 <body>
+<nav>
+<form action="/" method="get">
+    <button type="submit" class="top-btn" style="width: 4%;"><img src="static/images/unileedslogo.jpg" alt="UniLeeds App Logo" class="logo-image"></button>
+    </form>
+    {% block home_nav %}
+<form action="/" method="get">
+    <button type="submit" class="top-btn" style="left: 4%;">Home</button>
+    </form>
+    {% endblock %}
+    {% block timetable_nav %}
+<form action="/timetable" method="get">
+    <button type="submit" class="top-btn" style="left: 36%;">Timetable</button>
+    </form>
+    {% endblock %}
+    {% block settings_nav %}
+<form action="/settings" method="get">
+    <button type="submit" class="top-btn" style="left: 68%;">Settings</button>
+    </form>
+    {% endblock %}
+</nav>
 <main class="container">
-{% block main %}{% endblock %}
+
+{% block main %}
+{% endblock %}
 </main>
 </body>
 </html>

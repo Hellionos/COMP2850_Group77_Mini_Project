@@ -31,5 +31,12 @@ fun Application.configureRouting() {
                 )
             )
         }
+        get("/settings") {
+            call.respond(
+                PebbleContent(
+                    "settings.peb",emptyMap()
+                )
+            )
+        }
     }
 }

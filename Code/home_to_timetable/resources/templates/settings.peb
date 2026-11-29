@@ -1,0 +1,17 @@
+{% extends "base.peb" %}
+{% block title %}Settings{% endblock %}
+
+{% block settings_nav %}
+<form action="/settings" method="get">
+    <button type="submit" class="top-btn" style="left: 68%; background: #353a52;">Settings</button>
+    </form>
+    {% endblock %}
+
+{% block main %}
+
+<h1>Settings</h1>
+    <p>Customize your experience.</p>
+    <p>accessible font</p>
+    <p>dark mode toggle</p>
+
+{% endblock %}
