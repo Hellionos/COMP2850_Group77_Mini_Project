@@ -9,9 +9,19 @@
 
 {% block main %}
 
-<h1>Settings</h1>
+
+    <h1>Settings</h1>
     <p>Customize your experience.</p>
-    <p>accessible font</p>
-    <p>dark mode toggle</p>
+
+    <div>
+    <input type="checkbox" id="accessible-toggle">
+        <label for="accessible-toggle">Accessible Mode</label>
+    </div>
+
+    <div>
+    <input type="checkbox" id="dark-toggle">
+        <label for="dark-toggle">Dark Mode</label>
+    </div>
+
 
 {% endblock %}

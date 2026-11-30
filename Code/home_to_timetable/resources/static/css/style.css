@@ -1,3 +1,4 @@
+/* margin to leave room for navigation bar before loading page */
 main {
     margin-top: clamp(100px, 100px - 1vw, 200px);
 }
@@ -22,6 +23,7 @@ display: block;
     padding: 10px;
 }
 
+/* navigation bar */
 .top-btn {
     position: fixed;
     top: 0;
@@ -34,8 +36,25 @@ display: block;
     padding: 10px;
 }
 
-/* will implement this later */
-.dark-mode {
-    background-color: black;
+/* toggles */
+html.dark-mode {
+    background: #232429;
     color: white;
+
+}
+
+html.light-mode {
+    background: white;
+    color: black;
+
+}
+
+html.accessible-mode {
+    font-family: Verdana;
+    font-size: larger;
+}
+
+html.default-mode {
+    font-family: revert;
+    font-size: revert;
 }
