@@ -2,7 +2,7 @@
 {% block title %}Homepage{% endblock %}
 {% block home_nav %}
 <form action="/" method="get">
-    <button type="submit" class="top-btn home-btn" background: #353a52;">Home</button>
+    <button type="submit" class="top-btn home-btn" aria-current="page">Home</button>
     </form>
     {% endblock %}
 
