@@ -5,10 +5,74 @@
     <link rel="stylesheet" href="/static/css/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% block title %}Unileeds App Group 77{% endblock %}</title>
+
+    <!-- script to check state of toggles -->
+    <script>
+    if (localStorage.getItem("isDark") == "true") {
+        document.documentElement.classList.add('dark-mode');
+    } else {
+        document.documentElement.classList.add('light-mode');
+    }
+
+    if (localStorage.getItem("isAccess") == "true") {
+        document.documentElement.classList.add('accessible-mode');
+    } else {
+        document.documentElement.classList.add('default-mode');
+    }
+    </script>
+
 </head>
 <body>
+
+<nav>
+<form action="/" method="get">
+    <button type="submit" class="top-btn" style="width: 4%;"><img src="static/images/unileedslogo.jpg" alt="UniLeeds App Logo" class="logo-image"></button>
+    </form>
+    {% block home_nav %}
+<form action="/" method="get">
+    <button type="submit" class="top-btn" style="left: 4%;">Home</button>
+    </form>
+    {% endblock %}
+    {% block timetable_nav %}
+<form action="/timetable" method="get">
+    <button type="submit" class="top-btn" style="left: 36%;">Timetable</button>
+    </form>
+    {% endblock %}
+    {% block settings_nav %}
+<form action="/settings" method="get">
+    <button type="submit" class="top-btn" style="left: 68%;">Settings</button>
+    </form>
+    {% endblock %}
+</nav>
+
 <main class="container">
-{% block main %}{% endblock %}
+
+{% block main %}
+{% endblock %}
+
+<!-- script for toggling dark and accessible mode -->
+<script>
+const darktogglebutton = document.getElementById('dark-toggle');
+
+darktogglebutton.addEventListener('click', () => {
+document.documentElement.classList.toggle('dark-mode');
+document.documentElement.classList.toggle('light-mode');
+
+const isDarkMode = document.documentElement.classList.contains('dark-mode');
+localStorage.setItem('isDark', isDarkMode);
+});
+
+const accesstogglebutton = document.getElementById('accessible-toggle');
+
+accesstogglebutton.addEventListener('click', () => {
+document.documentElement.classList.toggle('accessible-mode');
+document.documentElement.classList.toggle('default-mode');
+
+const isAccessMode = document.documentElement.classList.contains('accessible-mode');
+localStorage.setItem('isAccess', isAccessMode);
+});
+</script>
+
 </main>
 </body>
 </html>

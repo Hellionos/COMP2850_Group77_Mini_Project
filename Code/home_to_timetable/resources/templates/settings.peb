@@ -1,0 +1,27 @@
+{% extends "base.peb" %}
+{% block title %}Settings{% endblock %}
+
+{% block settings_nav %}
+<form action="/settings" method="get">
+    <button type="submit" class="top-btn" style="left: 68%; background: #353a52;">Settings</button>
+    </form>
+    {% endblock %}
+
+{% block main %}
+
+
+    <h1>Settings</h1>
+    <p>Customize your experience.</p>
+
+    <div>
+    <input type="checkbox" id="accessible-toggle">
+        <label for="accessible-toggle">Accessible Mode</label>
+    </div>
+
+    <div>
+    <input type="checkbox" id="dark-toggle">
+        <label for="dark-toggle">Dark Mode</label>
+    </div>
+
+
+{% endblock %}
