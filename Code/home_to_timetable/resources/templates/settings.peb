@@ -3,7 +3,7 @@
 
 {% block settings_nav %}
 <form action="/settings" method="get">
-    <button type="submit" class="top-btn" style="left: 68%; background: #353a52;">Settings</button>
+    <button type="submit" class="top-btn settings-btn" background: #353a52;">Settings</button>
     </form>
     {% endblock %}
 

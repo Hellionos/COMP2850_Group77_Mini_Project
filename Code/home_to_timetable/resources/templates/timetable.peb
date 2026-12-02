@@ -3,7 +3,7 @@
 
 {% block timetable_nav %}
 <form action="/timetable" method="get">
-    <button type="submit" class="top-btn" style="left: 36%; background: #353a52;">Timetable</button>
+    <button type="submit" class="top-btn timetable-btn" background: #353a52;">Timetable</button>
 </form>
 {% endblock %}
 
@@ -29,7 +29,7 @@
     </form>
 
     <h2>{{ day }}</h2>
-
+    <div class="desktop-view">
     <table>
         <tr>
             <th scope="col">Start Time</th>
@@ -62,6 +62,34 @@
         </tr>
         {% endfor %}
     </table>
+    </div>
+
+    <!-- Mobile cards -->
+    <div class="mobile-view">
+        {% for activity in activities %}
+        <div class="activity-card">
+            <h3>{{ activity.name }}</h3>
+
+            <p><strong>Time:</strong>
+                {{ activity.startTime }} - {{ activity.endTime }}
+            </p>
+
+            <p><strong>Category:</strong>
+                {{ activity.category }}
+            </p>
+
+            <p><strong>Location:</strong>
+                {{ activity.location }}
+            </p>
+
+            <form action="/timetable/delete" method="post">
+                    <input type="hidden" name="id" value="{{ activity.id }}">
+                    <button type="submit" class="body-btn">Delete</button>
+            </form>
+
+        </div>
+        {% endfor %}
+    </div>
 
 <h2>Add a new activity</h2>
 <!-- Display the validation error if one exists -->
@@ -116,16 +144,29 @@
         <label for="location">Location:</label>
         <input type="text" id="location" name="location">
     </p>
-
+    <div class="desktop-view">
     <button type="submit">Add Activity</button>
+    </div>
+    <div class="mobile-view">
+    <button type="submit" class="body-btn">Add Activity</button>
+    </div>
 
 </form>
 
-
+    <div class="desktop-view">
     <form action="/" method="get">
         <button type="submit" class="bottom-btn">Go back to homepage</button>
     </form>
 
     <button type="button" class="bottom-btn">Check In</button>
+    </div>
+    <div class="mobile-view">
+    <form action="/" method="get">
+        <button type="submit" class="body-btn">Go back to homepage</button>
+    </form>
 
+    <button type="button" class="body-btn">Check In</button>
+    </div>
+
+</div>
 {% endblock %}
