@@ -26,7 +26,7 @@
 
 <nav>
 <form action="/" method="get">
-    <button type="submit" class="top-btn" style="width: 4%;"><img src="static/images/unileedslogo.jpg" alt="UniLeeds App Logo" class="logo-image"></button>
+    <button type="submit" class="top-btn" style="width: 10%;" ><img src="static/images/unileedslogo.jpg" alt="UniLeeds App Logo" class="logo-image"></button>
     </form>
     {% block home_nav %}
 <form action="/" method="get">
@@ -54,6 +54,11 @@
 <script>
 const darktogglebutton = document.getElementById('dark-toggle');
 
+if (darktogglebutton) {
+    darktogglebutton.checked =
+        localStorage.getItem('isDark') === 'true';
+}
+
 darktogglebutton.addEventListener('click', () => {
 document.documentElement.classList.toggle('dark-mode');
 document.documentElement.classList.toggle('light-mode');
@@ -63,6 +68,11 @@ localStorage.setItem('isDark', isDarkMode);
 });
 
 const accesstogglebutton = document.getElementById('accessible-toggle');
+
+if (accesstogglebutton) {
+    accesstogglebutton.checked =
+        localStorage.getItem('isAccess') === 'true';
+}
 
 accesstogglebutton.addEventListener('click', () => {
 document.documentElement.classList.toggle('accessible-mode');

@@ -4,128 +4,48 @@
 {% block timetable_nav %}
 <form action="/timetable" method="get">
     <button type="submit" class="top-btn" style="left: 36%; background: #353a52;">Timetable</button>
-</form>
-{% endblock %}
+    </form>
+    {% endblock %}
 
 {% block main %}
 
-    <h1>Student Planner</h1>
-    <p>Manage your studies, work and personal life.</p>
+    <h1>Student Timetable</h1>
+    <p>Welcome to my timetable website.</p>
 
     <form action="/timetable" method="get">
         <label for="day">Select a day:</label>
 
-        <select id="day" name="day">
-            <option value="Monday" {% if day == "Monday" %}selected{% endif %}>Monday</option>
-            <option value="Tuesday" {% if day == "Tuesday" %}selected{% endif %}>Tuesday</option>
-            <option value="Wednesday" {% if day == "Wednesday" %}selected{% endif %}>Wednesday</option>
-            <option value="Thursday" {% if day == "Thursday" %}selected{% endif %}>Thursday</option>
-            <option value="Friday" {% if day == "Friday" %}selected{% endif %}>Friday</option>
-            <option value="Saturday" {% if day == "Saturday" %}selected{% endif %}>Saturday</option>
-            <option value="Sunday" {% if day == "Sunday" %}selected{% endif %}>Sunday</option>
-        </select>
+        
+<select id="day" name="day">
+    <option value="Monday" {% if day == "Monday" %}selected{% endif %}>Monday</option>
+    <option value="Tuesday" {% if day == "Tuesday" %}selected{% endif %}>Tuesday</option>
+    <option value="Wednesday" {% if day == "Wednesday" %}selected{% endif %}>Wednesday</option>
+    <option value="Thursday" {% if day == "Thursday" %}selected{% endif %}>Thursday</option>
+    <option value="Friday" {% if day == "Friday" %}selected{% endif %}>Friday</option>
+</select>
 
-        <button type="submit">View Schedule</button>
+
+        <button type="submit">View Timetable</button>
     </form>
 
     <h2>{{ day }}</h2>
 
     <table>
         <tr>
-            <th scope="col">Start Time</th>
-            <th scope="col">End Time</th>
-            <th scope="col">Activity</th>
-            <th scope="col">Category</th>
-            <th scope="col">Location</th>
-            <th scope="col">Action</th>
+            <th>Time</th>
+            <th>Module</th>
+            <th>Room</th>
         </tr>
 
-        {% for activity in activities %}
+        {% for course in courses %}
         <tr>
-            <td>{{ activity.startTime }}</td>
-            <td>{{ activity.endTime }}</td>
-            <td>{{ activity.name }}</td>
-            <td>{{ activity.category }}</td>
-            <td>{{ activity.location }}</td>
-
-            <!-- Delete the selected activity -->
-            <td>
-                <form action="/timetable/delete" method="post">
-                    <input type="hidden" name="id" value="{{ activity.id }}">
-                    <button type="submit">Delete</button>
-                </form>
-            </td>
-        </tr>
-        {% else %}
-        <tr>
-            <td colspan="6">No activities scheduled.</td>
+            <td>{{ course.time }}</td>
+            <td>{{ course.module }}</td>
+            <td>{{ course.room }}</td>
         </tr>
         {% endfor %}
+
     </table>
 
-<h2>Add a new activity</h2>
-<!-- Display the validation error if one exists -->
-{% if error is defined %}
-     <p role="alert" style="color: red;">
-          {{ error }}
-     </p>
-{% endif %}     
-
-<form action="/timetable/add" method="post">
-
-    <label for="activityDay">Day:</label>
-    <select id="activityDay" name="day">
-        <option value="Monday">Monday</option>
-        <option value="Tuesday">Tuesday</option>
-        <option value="Wednesday">Wednesday</option>
-        <option value="Thursday">Thursday</option>
-        <option value="Friday">Friday</option>
-        <option value="Saturday">Saturday</option>
-        <option value="Sunday">Sunday</option>
-    </select>
-
-    <p>
-        <label for="startTime">Start time:</label>
-        <input type="time" id="startTime" name="startTime" required>
-    </p>
-
-    <p>
-        <label for="endTime">End time:</label>
-        <input type="time" id="endTime" name="endTime" required>
-    </p>
-
-    <p>
-        <label for="name">Activity name:</label>
-        <input type="text" id="name" name="name" required>
-    </p>
-
-    <p>
-        <label for="category">Category:</label>
-        <select id="category" name="category">
-            <option value="Lecture">Lecture</option>
-            <option value="Lab">Lab</option>
-            <option value="Work">Work</option>
-            <option value="Study">Study</option>
-            <option value="Exercise">Exercise</option>
-            <option value="Personal">Personal</option>
-            <option value="Other">Other</option>
-        </select>
-    </p>
-
-    <p>
-        <label for="location">Location:</label>
-        <input type="text" id="location" name="location">
-    </p>
-
-    <button type="submit">Add Activity</button>
-
-</form>
-
-
-    <form action="/" method="get">
-        <button type="submit" class="bottom-btn">Go back to homepage</button>
-    </form>
-
-    <button type="button" class="bottom-btn">Check In</button>
-
 {% endblock %}
+<button class="bottom-btn">Check In</button>
