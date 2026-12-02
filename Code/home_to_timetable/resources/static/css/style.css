@@ -4,7 +4,7 @@ main {
 }
 
 .logo-image {
-    width: 70%;
+    width: 100%;
     height: 100%;
     display: block;
     padding: 0px; /*The padding needs to be low so the logo can fit in the top left corner*/
@@ -23,6 +23,10 @@ main {
     background: #515569;
     color: white;
     padding: 0px;
+}
+
+.top-btn[aria-current="page"] {
+    background: #9aa1c7;
 }
 
 .logo-btn {
