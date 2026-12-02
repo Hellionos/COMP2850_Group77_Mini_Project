@@ -4,10 +4,8 @@ main {
 }
 
 .logo-image {
-    width: 25%;
-    max-width: 120px;
-    min-width: 60px;
-    height: auto;
+    width: 70%;
+    height: 100%;
     display: block;
     padding: 0px; /*The padding needs to be low so the logo can fit in the top left corner*/
 }
@@ -17,14 +15,34 @@ main {
     position: fixed;
     top: 0;
     left: 0;
-    width: 32%; /*This still needs to be looked at because the phone viewing cuts the logo off*/
-    height: 9%;
+    width: clamp(20px, 30%, 1000px); /*This still needs to be looked at because the phone viewing cuts the logo off*/
+    height: clamp(10px, 10%, 100px);
     font-family: inherit; /* The text on the buttons should also be affected by accessible mode */
     font-size: inherit;
 
     background: #515569;
     color: white;
     padding: 0px;
+}
+
+.logo-btn {
+    left: 0%;
+    width: 7%;
+}
+
+.home-btn {
+    left: 7%;
+    width: 31%;
+}
+
+.timetable-btn {
+    left: 38%;
+    width: 31%;
+}
+
+.settings-btn {
+    left: 69%;
+    width: 31%;
 }
 
 .body-btn {
@@ -40,6 +58,27 @@ main {
 
     border-radius: 8px;
 }
+
+
+.desktop-view {
+    display: block;
+}
+
+.mobile-view {
+    display: none;
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+    .desktop-view {
+        display: none;
+    }
+
+    .mobile-view {
+        display: block;
+    }
+}
+
 
 /* toggles */
 html.dark-mode {
