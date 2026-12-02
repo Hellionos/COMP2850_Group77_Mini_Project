@@ -3,7 +3,7 @@
 
 {% block timetable_nav %}
 <form action="/timetable" method="get">
-    <button type="submit" class="top-btn timetable-btn" background: #353a52;">Timetable</button>
+    <button type="submit" class="top-btn timetable-btn" aria-current="page">Timetable</button>
 </form>
 {% endblock %}
 
