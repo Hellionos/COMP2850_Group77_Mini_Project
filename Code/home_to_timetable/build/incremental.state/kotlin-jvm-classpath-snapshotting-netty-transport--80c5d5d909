@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-transport-classes-kqueue\\4.2.16.Final\\netty-transport-classes-kqueue-4.2.16.Final.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-transport-classes-kqueue\\4.2.16.Final\\netty-transport-classes-kqueue-4.2.16.Final.jar": "size 116819 mtime 2026-12-02T17:56:25.3088283Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-transport-classes-kqueue-4.2.16.Final.jar-ff573b65d02998f2cf26efea714ee8d9ca0c874732c2e3f186e9ca737ee8abda.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-transport-classes-kqueue-4.2.16.Final.jar-ff573b65d02998f2cf26efea714ee8d9ca0c874732c2e3f186e9ca737ee8abda.abi": "size 16633 mtime 2026-12-02T17:56:37.7232745Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

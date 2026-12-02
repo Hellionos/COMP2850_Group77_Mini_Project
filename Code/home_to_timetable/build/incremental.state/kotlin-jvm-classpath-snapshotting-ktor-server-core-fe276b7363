@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-server-core-jvm\\3.5.2\\ktor-server-core-jvm-3.5.2.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-server-core-jvm\\3.5.2\\ktor-server-core-jvm-3.5.2.jar": "size 949125 mtime 2026-12-02T17:56:24.8514289Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-server-core-jvm-3.5.2.jar-d21790a031e578bb5e379498506d20232f3f21d5bb3b0244051535679471759a.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-server-core-jvm-3.5.2.jar-d21790a031e578bb5e379498506d20232f3f21d5bb3b0244051535679471759a.abi": "size 119871 mtime 2026-12-02T17:56:37.855947Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

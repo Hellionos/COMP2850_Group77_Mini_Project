@@ -1,0 +1,44 @@
+Kotlin Toolchain version 0.12.2 (82a1532, 2026-09-15)
+running on Windows 11 10.0 jvm arch amd64
+
+00:01.401 INFO  :home_to_timetable:compileJvm Slf4jExtensionsKt         Compiling module 'home_to_timetable' for platform 'jvm'...
+00:01.939 INFO  :home_to_timetable:compileJvm KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+00:04.394 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\Application.kt:5:5: Overload resolution ambiguity between candidates:
+fun Application.configureRouting(): Unit
+fun ??? (Unresolved qualified name: Application).configureRouting(): Unit
+00:04.395 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/Application.kt:5:5: Overload resolution ambiguity between candidates:
+fun Application.configureRouting(): Unit
+fun ??? (Unresolved qualified name: Application).configureRouting(): Unit
+00:04.399 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:1:5: Unresolved reference 'Application'.
+00:04.399 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:1:5: Unresolved reference 'Application'.
+00:04.400 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:2:5: Unresolved reference 'routing'.
+00:04.400 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:2:5: Unresolved reference 'routing'.
+00:04.401 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:4:9: Unresolved reference 'staticResources'.
+00:04.402 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:4:9: Unresolved reference 'staticResources'.
+00:04.402 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:6:9: Unresolved reference 'Application'.
+00:04.402 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:6:9: Unresolved reference 'Application'.
+00:04.405 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:6:18: Too many arguments for 'fun MatchGroupCollection.get(name: String): MatchGroup?'.
+00:04.406 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:6:18: Too many arguments for 'fun MatchGroupCollection.get(name: String): MatchGroup?'.
+00:04.408 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:7:13: Unresolved reference 'call'.
+00:04.408 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:7:13: Unresolved reference 'call'.
+00:04.411 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:8:17: Unresolved reference 'PebbleContent'.
+00:04.411 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:8:17: Unresolved reference 'PebbleContent'.
+00:04.413 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:9:32: Cannot infer type for type parameter 'K'. Specify it explicitly.
+00:04.413 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:9:32: Cannot infer type for type parameter 'K'. Specify it explicitly.
+00:04.417 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:9:32: Cannot infer type for type parameter 'V'. Specify it explicitly.
+00:04.417 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:9:32: Cannot infer type for type parameter 'V'. Specify it explicitly.
+00:04.419 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:13:9: Unresolved reference 'Application'.
+00:04.419 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:13:9: Unresolved reference 'Application'.
+00:04.422 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:13:31: Too many arguments for 'fun MatchGroupCollection.get(name: String): MatchGroup?'.
+00:04.422 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:13:31: Too many arguments for 'fun MatchGroupCollection.get(name: String): MatchGroup?'.
+00:04.424 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:15:26: Unresolved reference 'call'.
+00:04.424 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:15:26: Unresolved reference 'call'.
+00:04.426 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:19:21: Unresolved reference 'call'.
+00:04.426 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:19:21: Unresolved reference 'call'.
+00:04.428 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:22:21: Unresolved reference 'call'.
+00:04.428 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:22:21: Unresolved reference 'call'.
+00:04.430 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:30:13: Unresolved reference 'call'.
+00:04.430 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:30:13: Unresolved reference 'call'.
+00:04.433 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:31:17: Unresolved reference 'PebbleContent'.
+00:04.434 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:31:17: Unresolved reference 'PebbleContent'.
+00:04.470 ERROR                           MainKt                    Task ':home_to_timetable:compileJvm' failed: Kotlin compilation failed with 17 errors (see above)

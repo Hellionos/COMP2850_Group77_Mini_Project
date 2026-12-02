@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-codec-protobuf\\4.2.16.Final\\netty-codec-protobuf-4.2.16.Final.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-codec-protobuf\\4.2.16.Final\\netty-codec-protobuf-4.2.16.Final.jar": "size 15108 mtime 2026-12-02T17:56:25.4287849Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-codec-protobuf-4.2.16.Final.jar-eb7365e485a7f34bbd8b061d0180fa284c0bd829fb2b67e6c50511d35cfac0ca.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-codec-protobuf-4.2.16.Final.jar-eb7365e485a7f34bbd8b061d0180fa284c0bd829fb2b67e6c50511d35cfac0ca.abi": "size 2092 mtime 2026-12-02T17:56:37.6394555Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

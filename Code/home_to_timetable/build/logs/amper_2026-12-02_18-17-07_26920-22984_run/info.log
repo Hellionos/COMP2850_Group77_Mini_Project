@@ -1,0 +1,7 @@
+Kotlin Toolchain version 0.12.2 (82a1532, 2026-09-15)
+running on Windows 11 10.0 jvm arch amd64
+
+00:01.466 INFO  :home_to_timetable:compileJvm Slf4jExtensionsKt         Compiling module 'home_to_timetable' for platform 'jvm'...
+00:06.311 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\Routing.kt:37:1: Syntax error: Expecting a top level declaration.
+00:06.314 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/Routing.kt:37:1: Syntax error: Expecting a top level declaration.
+00:06.375 ERROR                           MainKt                    Task ':home_to_timetable:compileJvm' failed: Kotlin compilation failed with 1 errors (see above)

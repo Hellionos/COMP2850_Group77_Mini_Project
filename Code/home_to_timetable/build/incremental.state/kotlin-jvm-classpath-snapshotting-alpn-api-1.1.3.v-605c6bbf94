@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\eclipse\\jetty\\alpn\\alpn-api\\1.1.3.v20160715\\alpn-api-1.1.3.v20160715.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\eclipse\\jetty\\alpn\\alpn-api\\1.1.3.v20160715\\alpn-api-1.1.3.v20160715.jar": "size 5557 mtime 2026-12-02T17:56:25.9427296Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\alpn-api-1.1.3.v20160715.jar-0c774b8ce6a9504c0a7da8ca091b5664c3bbdd93fb08876c3e10ac1c689d73cf.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\alpn-api-1.1.3.v20160715.jar-0c774b8ce6a9504c0a7da8ca091b5664c3bbdd93fb08876c3e10ac1c689d73cf.abi": "size 1040 mtime 2026-12-02T17:56:37.5787807Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

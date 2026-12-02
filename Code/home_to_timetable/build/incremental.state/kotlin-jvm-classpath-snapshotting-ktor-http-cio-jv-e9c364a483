@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-http-cio-jvm\\3.5.2\\ktor-http-cio-jvm-3.5.2.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-http-cio-jvm\\3.5.2\\ktor-http-cio-jvm-3.5.2.jar": "size 134338 mtime 2026-12-02T17:56:25.1050824Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-http-cio-jvm-3.5.2.jar-8bd58a579717d6003fd845b7139037ba5f6251c8f98ab3a85490c1f0e21edfd0.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-http-cio-jvm-3.5.2.jar-8bd58a579717d6003fd845b7139037ba5f6251c8f98ab3a85490c1f0e21edfd0.abi": "size 13033 mtime 2026-12-02T17:56:37.6736012Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

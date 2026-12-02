@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-serialization-jvm\\3.5.2\\ktor-serialization-jvm-3.5.2.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-serialization-jvm\\3.5.2\\ktor-serialization-jvm-3.5.2.jar": "size 22962 mtime 2026-12-02T17:56:24.8161047Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-serialization-jvm-3.5.2.jar-941a4c752606b189e8273e4475a748f78de729bdf69cc68b2e06ce1c80395913.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-serialization-jvm-3.5.2.jar-941a4c752606b189e8273e4475a748f78de729bdf69cc68b2e06ce1c80395913.abi": "size 3937 mtime 2026-12-02T17:56:37.6214596Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

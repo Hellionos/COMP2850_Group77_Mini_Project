@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\unbescape\\unbescape\\1.1.6.RELEASE\\unbescape-1.1.6.RELEASE.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\unbescape\\unbescape\\1.1.6.RELEASE\\unbescape-1.1.6.RELEASE.jar": "size 173935 mtime 2026-12-02T17:56:25.8876211Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\unbescape-1.1.6.RELEASE.jar-4d6be691420399c92c2323d072d7c74ffc29aec752e4d087b0f8480db824bcbb.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\unbescape-1.1.6.RELEASE.jar-4d6be691420399c92c2323d072d7c74ffc29aec752e4d087b0f8480db824bcbb.abi": "size 15513 mtime 2026-12-02T17:56:37.7131237Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

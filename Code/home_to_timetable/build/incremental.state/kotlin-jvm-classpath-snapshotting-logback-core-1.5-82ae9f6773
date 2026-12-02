@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\ch\\qos\\logback\\logback-core\\1.5.38\\logback-core-1.5.38.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\ch\\qos\\logback\\logback-core\\1.5.38\\logback-core-1.5.38.jar": "size 641090 mtime 2026-12-02T17:56:25.3282132Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\logback-core-1.5.38.jar-b464ab9bd285bc43e83c8526fe7be9a6af9503113efe6bc9257bcfc9bdf04e54.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\logback-core-1.5.38.jar-b464ab9bd285bc43e83c8526fe7be9a6af9503113efe6bc9257bcfc9bdf04e54.abi": "size 144934 mtime 2026-12-02T17:56:37.6304566Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

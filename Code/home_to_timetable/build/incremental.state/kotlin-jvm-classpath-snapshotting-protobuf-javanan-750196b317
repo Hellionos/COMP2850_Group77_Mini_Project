@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\com\\google\\protobuf\\nano\\protobuf-javanano\\3.0.0-alpha-7\\protobuf-javanano-3.0.0-alpha-7.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\com\\google\\protobuf\\nano\\protobuf-javanano\\3.0.0-alpha-7\\protobuf-javanano-3.0.0-alpha-7.jar": "size 50197 mtime 2026-12-02T17:56:25.6526553Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\protobuf-javanano-3.0.0-alpha-7.jar-2b043c4b9c271f6d7a1c59c34ac335628919d55b14e0328cee35a7215c9e4b27.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\protobuf-javanano-3.0.0-alpha-7.jar-2b043c4b9c271f6d7a1c59c34ac335628919d55b14e0328cee35a7215c9e4b27.abi": "size 4782 mtime 2026-12-02T17:56:37.724271Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

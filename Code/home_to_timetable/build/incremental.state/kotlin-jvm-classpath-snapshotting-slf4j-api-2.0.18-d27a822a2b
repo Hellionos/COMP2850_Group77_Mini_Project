@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\slf4j\\slf4j-api\\2.0.18\\slf4j-api-2.0.18.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\slf4j\\slf4j-api\\2.0.18\\slf4j-api-2.0.18.jar": "size 69982 mtime 2026-12-02T17:56:25.1474583Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\slf4j-api-2.0.18.jar-805f2e04eca92e8eb25ddb191a071ea5e4388bca04ddfb26676d3668e54af908.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\slf4j-api-2.0.18.jar-805f2e04eca92e8eb25ddb191a071ea5e4388bca04ddfb26676d3668e54af908.abi": "size 11890 mtime 2026-12-02T17:56:37.5868063Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

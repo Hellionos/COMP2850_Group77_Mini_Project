@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-buffer\\4.2.16.Final\\netty-buffer-4.2.16.Final.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-buffer\\4.2.16.Final\\netty-buffer-4.2.16.Final.jar": "size 378032 mtime 2026-12-02T17:56:25.1364606Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-buffer-4.2.16.Final.jar-1f986d48978109a9c3f052d4961cc70de66f19dc10d9005d6da543d78e01d448.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-buffer-4.2.16.Final.jar-1f986d48978109a9c3f052d4961cc70de66f19dc10d9005d6da543d78e01d448.abi": "size 46708 mtime 2026-12-02T17:56:37.7661214Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

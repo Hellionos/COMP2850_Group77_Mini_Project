@@ -31,5 +31,26 @@ fun Application.configureRouting() {
                 )
             )
         }
+        get("/week-selector") {
+
+            val semester=call.request.queryParameters["semester"] ?:""
+
+            val week=
+                if(semester=="s1") {
+                    call.request.queryParameters["s1week"] ?:""
+                }
+                else {
+                    call.request.queryParameters["s1week"] ?:""
+                }
+
+            val model = mapOf(
+                "semester" to semester,
+                "week" to week
+            )
+
+            call.respond(
+                PebbleContent("week-selector.peb", model)
+            )
+        }
     }
 }

@@ -1,0 +1,5 @@
+Kotlin Toolchain version 0.12.2 (82a1532, 2026-09-15)
+running on Windows 11 10.0 jvm arch amd64
+
+00:15.004 INFO  :home_to_timetable:compileJvm Slf4jExtensionsKt         Compiling module 'home_to_timetable' for platform 'jvm'...
+00:23.287 ERROR                           MainKt                    Task ':home_to_timetable:runJvm' failed: Process failed with exit code 1

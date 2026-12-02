@@ -1,0 +1,48 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "inputDirsDestPaths": "[., .]",
+        "jarConfig": "{\"mainClassFqn\":\"ApplicationKt\"}",
+        "outputJarPath": "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\tasks\\_home_to_timetable_jarJvm\\home_to_timetable-jvm.jar"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output\\ApplicationKt.class": "size 1111 mtime 2026-12-02T18:03:07.4296328Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output\\Course.class": "size 3621 mtime 2026-12-02T18:03:07.4296328Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output\\CourseDataKt.class": "size 1350 mtime 2026-12-02T18:03:07.4306333Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output\\META-INF\\home_to_timetable.kotlin_module": "size 81 mtime 2026-12-02T18:19:08.5311418Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output\\RoutingKt$configureRouting$1$1.class": "size 5482 mtime 2026-12-02T18:19:08.528842Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output\\RoutingKt$configureRouting$1$2.class": "size 7448 mtime 2026-12-02T18:19:08.5300315Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output\\RoutingKt$configureRouting$1$3.class": "size 6588 mtime 2026-12-02T18:19:08.5300315Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output\\RoutingKt.class": "size 2521 mtime 2026-12-02T18:19:08.528842Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\kotlin-output\\TemplatesKt.class": "size 2585 mtime 2026-12-02T18:03:07.4326325Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\.idea\\.gitignore": "size 283 mtime 2026-12-02T18:04:38.003Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\.idea\\misc.xml": "size 276 mtime 2026-12-02T18:04:33.601735Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\.idea\\modules.xml": "size 277 mtime 2026-12-02T18:04:33.5947348Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\.idea\\resources.iml": "size 344 mtime 2026-12-02T18:04:33.5257241Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\.idea\\vcs.xml": "size 194 mtime 2026-12-02T18:04:36.4521424Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\.idea\\workspace.xml": "size 5230 mtime 2026-12-02T18:46:36.5920231Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\application.yaml": "size 116 mtime 2026-12-02T17:13:02.5860751Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\logback.xml": "size 436 mtime 2026-12-02T17:13:02.5860751Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\static\\css\\style.css": "size 261 mtime 2026-12-02T17:13:02.5870773Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\static\\images\\unileedslogo.jpg": "size 21000 mtime 2026-12-02T17:13:02.5880761Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\static\\index.html": "size 627 mtime 2026-12-02T17:13:02.5890743Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\static\\js\\week-selector.js": "size 395 mtime 2026-12-02T18:37:43.965Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\templates\\base.peb": "size 376 mtime 2026-12-02T17:13:02.5890743Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\templates\\home.peb": "size 284 mtime 2026-12-02T18:21:35.369Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\templates\\timetable.peb": "size 1493 mtime 2026-12-02T18:44:47.707Z",
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\artifacts\\CompiledJvmArtifact\\home_to_timetablejvm\\resources-output\\templates\\week-selector.peb": "size 1381 mtime 2026-12-02T18:59:56.533Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\tasks\\_home_to_timetable_jarJvm\\home_to_timetable-jvm.jar"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\tasks\\_home_to_timetable_jarJvm\\home_to_timetable-jvm.jar": "size 32847 mtime 2026-12-02T19:00:04.0379723Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

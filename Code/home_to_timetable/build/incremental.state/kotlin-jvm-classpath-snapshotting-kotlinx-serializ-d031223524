@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-serialization-core-jvm\\1.11.0\\kotlinx-serialization-core-jvm-1.11.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-serialization-core-jvm\\1.11.0\\kotlinx-serialization-core-jvm-1.11.0.jar": "size 404509 mtime 2026-12-02T17:56:24.9426485Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\kotlinx-serialization-core-jvm-1.11.0.jar-d525e2c69e7c3370a4571ff003eaa866df2e42ebc754e86f846d8e4594264d92.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\kotlinx-serialization-core-jvm-1.11.0.jar-d525e2c69e7c3370a4571ff003eaa866df2e42ebc754e86f846d8e4594264d92.abi": "size 75370 mtime 2026-12-02T17:56:37.8679442Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

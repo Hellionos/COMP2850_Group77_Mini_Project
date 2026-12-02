@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-coroutines-core-jvm\\1.11.0\\kotlinx-coroutines-core-jvm-1.11.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-coroutines-core-jvm\\1.11.0\\kotlinx-coroutines-core-jvm-1.11.0.jar": "size 1577052 mtime 2026-12-02T17:56:24.8749505Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\kotlinx-coroutines-core-jvm-1.11.0.jar-a75005b99d50eb6bbde7aae83de8eeb7c0a9cdf9153cfa4ff4e53bda8bb60c8e.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\kotlinx-coroutines-core-jvm-1.11.0.jar-a75005b99d50eb6bbde7aae83de8eeb7c0a9cdf9153cfa4ff4e53bda8bb60c8e.abi": "size 198066 mtime 2026-12-02T17:56:37.9209496Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

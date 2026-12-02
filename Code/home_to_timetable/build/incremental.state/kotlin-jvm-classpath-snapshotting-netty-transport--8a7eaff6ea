@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-transport-classes-epoll\\4.2.16.Final\\netty-transport-classes-epoll-4.2.16.Final.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-transport-classes-epoll\\4.2.16.Final\\netty-transport-classes-epoll-4.2.16.Final.jar": "size 159935 mtime 2026-12-02T17:56:25.1921639Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-transport-classes-epoll-4.2.16.Final.jar-7b2ba137ff0c2a703251adbe3268c8471dc141a04ddf20403cfa8c9889a84eef.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-transport-classes-epoll-4.2.16.Final.jar-7b2ba137ff0c2a703251adbe3268c8471dc141a04ddf20403cfa8c9889a84eef.abi": "size 21535 mtime 2026-12-02T17:56:37.7151249Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

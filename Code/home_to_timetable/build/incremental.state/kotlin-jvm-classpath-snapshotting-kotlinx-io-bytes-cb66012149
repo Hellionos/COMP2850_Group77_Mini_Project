@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-io-bytestring-jvm\\0.9.1\\kotlinx-io-bytestring-jvm-0.9.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-io-bytestring-jvm\\0.9.1\\kotlinx-io-bytestring-jvm-0.9.1.jar": "size 22776 mtime 2026-12-02T17:56:24.8749505Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\kotlinx-io-bytestring-jvm-0.9.1.jar-254d7f39441ddcc89dde66a020cea0deb9cfc064a483800181a7c8f12be7235c.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\kotlinx-io-bytestring-jvm-0.9.1.jar-254d7f39441ddcc89dde66a020cea0deb9cfc064a483800181a7c8f12be7235c.abi": "size 3353 mtime 2026-12-02T17:56:37.7816547Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

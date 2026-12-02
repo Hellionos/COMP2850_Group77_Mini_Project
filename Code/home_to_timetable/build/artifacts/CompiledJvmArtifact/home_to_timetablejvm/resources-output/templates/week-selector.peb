@@ -1,0 +1,48 @@
+{% extends "base.peb" %}
+{% block title %}week selector{% endblock %}
+{% block main %}
+  <head>
+    <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
+    <script src="/static/js/week-selector.js"></script>
+  </head>
+
+  <form action="/timetable" method="get">
+    <button>day view</button>
+  </form>
+  <br><br>
+
+  <form action="/week-selector" method="get">
+  <input type="radio" name="semester" value="s1"
+        {% if semester == "s1" %}checked{% endif %}>
+    <label>Semester 1</label>
+
+    <select id="s1" name="week">
+        {% for i in 1..11 %}
+            <option value="week{{ i }}"
+                {% if week == "week" ~ i %}selected{% endif %}>
+                Week {{ i }}
+            </option>
+        {% endfor %}
+    </select>
+
+    <input type="radio" name="semester" value="s2"
+        {% if semester == "s2" %}checked{% endif %}>
+    <label>Semester 2</label>
+
+    <select id="s2" name="week">
+        {% for i in 1..11 %}
+            <option value="week{{ i }}"
+                {% if week == "week" ~ i %}selected{% endif %}>
+                Week {{ i }}
+            </option>
+        {% endfor %}
+    </select>
+
+    <br>
+
+    <button type="submit">view week</button>
+  </form>
+
+<form action="/" method="get">
+    <button type="submit" class="bottom-btn">Go back to homepage</button>
+{% endblock %}

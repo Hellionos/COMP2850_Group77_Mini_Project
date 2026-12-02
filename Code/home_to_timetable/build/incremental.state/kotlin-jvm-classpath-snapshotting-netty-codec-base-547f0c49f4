@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-codec-base\\4.2.16.Final\\netty-codec-base-4.2.16.Final.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-codec-base\\4.2.16.Final\\netty-codec-base-4.2.16.Final.jar": "size 155355 mtime 2026-12-02T17:56:25.2504356Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-codec-base-4.2.16.Final.jar-610f241d000415da39872af63418f93e32e5afc3715dfaca3fbeec4a7171a01a.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\netty-codec-base-4.2.16.Final.jar-610f241d000415da39872af63418f93e32e5afc3715dfaca3fbeec4a7171a01a.abi": "size 26210 mtime 2026-12-02T17:56:37.6384604Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

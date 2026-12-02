@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-websockets-jvm\\3.5.2\\ktor-websockets-jvm-3.5.2.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-websockets-jvm\\3.5.2\\ktor-websockets-jvm-3.5.2.jar": "size 192283 mtime 2026-12-02T17:56:24.817116Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-websockets-jvm-3.5.2.jar-db0fc911866cfa5d18d6a92ac7fc53cb4642f4861bc19f6a61844303ccbbe066.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-websockets-jvm-3.5.2.jar-db0fc911866cfa5d18d6a92ac7fc53cb4642f4861bc19f6a61844303ccbbe066.abi": "size 19643 mtime 2026-12-02T17:56:37.681132Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

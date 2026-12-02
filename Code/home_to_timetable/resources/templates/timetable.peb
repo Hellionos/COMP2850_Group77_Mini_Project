@@ -5,6 +5,10 @@
     <h1>Student Timetable</h1>
     <p>Welcome to my timetable website.</p>
 
+    <form action="/week-selector" method="get">
+    <button>week view</button>
+    </form>
+
     <form action="/timetable" method="get">
         <label for="day">Select a day:</label>
 

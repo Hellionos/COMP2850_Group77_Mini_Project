@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.12.2",
+    "inputValues": {
+        "kotlinVersion": "2.4.10"
+    },
+    "inputFiles": [
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-network-jvm\\3.5.2\\ktor-network-jvm-3.5.2.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\alexp\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-network-jvm\\3.5.2\\ktor-network-jvm-3.5.2.jar": "size 200150 mtime 2026-12-02T17:56:24.8714865Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-network-jvm-3.5.2.jar-edb3a904b2319cf4c7096f24df95763c0bfeb28eb2afabbbee6c8e8d03092189.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\alexp\\Code\\COMP2850_Group77_Mini_Project\\Code\\home_to_timetable\\build\\ic-cache\\classpath-snapshots\\ktor-network-jvm-3.5.2.jar-edb3a904b2319cf4c7096f24df95763c0bfeb28eb2afabbbee6c8e8d03092189.abi": "size 29564 mtime 2026-12-02T17:56:37.7999468Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

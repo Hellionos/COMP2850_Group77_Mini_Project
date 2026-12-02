@@ -1,0 +1,33 @@
+Kotlin Toolchain version 0.12.2 (82a1532, 2026-09-15)
+running on Windows 11 10.0 jvm arch amd64
+
+00:34.630 INFO  :home_to_timetable:compileJvm Downloader                Downloading https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip to C:\Users\alexp\AppData\Local\JetBrains\Kotlin\download.cache\27a5a85f3b-OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip
+00:39.949 INFO  :home_to_timetable:compileJvm Slf4jExtensionsKt         Compiling module 'home_to_timetable' for platform 'jvm'...
+00:46.164 INFO  :home_to_timetable:compileJvm KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+00:48.499 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:1:1: Syntax error: Expecting a top level declaration.
+00:48.500 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:1:1: Syntax error: Expecting a top level declaration.
+00:48.502 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:1:4: Syntax error: Expecting a top level declaration.
+00:48.502 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:1:4: Syntax error: Expecting a top level declaration.
+00:48.503 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:1:5: Syntax error: Expecting a top level declaration.
+00:48.503 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:1:5: Syntax error: Expecting a top level declaration.
+00:48.505 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:1:6: Syntax error: Expecting a top level declaration.
+00:48.505 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:1:6: Syntax error: Expecting a top level declaration.
+00:48.506 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:1:20: Syntax error: Expecting a top level declaration.
+00:48.506 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:1:20: Syntax error: Expecting a top level declaration.
+00:48.507 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:1:21: Syntax error: Expecting a top level declaration.
+00:48.507 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:1:21: Syntax error: Expecting a top level declaration.
+00:48.508 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:1:23: Syntax error: Expecting a top level declaration.
+00:48.508 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:1:23: Syntax error: Expecting a top level declaration.
+00:48.510 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:1:23: Function declaration must have a name.
+00:48.510 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:1:23: Function declaration must have a name.
+00:48.511 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:3:18: Unresolved reference 'call'.
+00:48.511 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:3:18: Unresolved reference 'call'.
+00:48.512 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:7:13: Unresolved reference 'call'.
+00:48.512 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:7:13: Unresolved reference 'call'.
+00:48.513 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:10:13: Unresolved reference 'call'.
+00:48.513 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:10:13: Unresolved reference 'call'.
+00:48.514 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:18:5: Unresolved reference 'call'.
+00:48.514 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:18:5: Unresolved reference 'call'.
+00:48.516 ERROR :home_to_timetable:compileJvm LoggingProblemReporter    C:\Users\alexp\Code\COMP2850_Group77_Mini_Project\Code\home_to_timetable\src\week-selector.kt:19:9: Unresolved reference 'PebbleContent'.
+00:48.516 ERROR :home_to_timetable:compileJvm KotlinBuildToolsApiKt     C:/Users/alexp/Code/COMP2850_Group77_Mini_Project/Code/home_to_timetable/src/week-selector.kt:19:9: Unresolved reference 'PebbleContent'.
+00:48.555 ERROR :home_to_timetable:resolveDependenciesJvm MainKt                    Task ':home_to_timetable:compileJvm' failed: Kotlin compilation failed with 13 errors (see above)
