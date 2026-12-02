@@ -1,4 +1,5 @@
 {% extends "base.peb" %}
+{% block title %}Homepage{% endblock %}
 {% block home_nav %}
 <form action="/" method="get">
     <button type="submit" class="top-btn" style="left: 4%; background: #353a52;">Home</button>
@@ -8,13 +9,25 @@
 {% block main %}
     <h1>Welcome to the homepage</h1>
 
-    <form action="/timetable" method="get">
-    <button>Timetable</button>
-    </form>
-
-    <form action="/settings" method="get">
-    <button>Settings</button>
-    </form>
-
+<a href="https://www.leeds.ac.uk/"
+target="_blank"
+rel="noopener noreferrer"
+class="body-btn">
+Leeds University
+</a>
+ 
+<a href="https://minerva.leeds.ac.uk/"
+target="_blank"
+rel="noopener noreferrer"
+class="body-btn">
+Minerva
+</a>
+ 
+<a href="https://outlook.cloud.microsoft/mail/"
+target="_blank"
+rel="noopener noreferrer"
+class="body-btn">
+Outlook
+</a>
 
 {% endblock %}
