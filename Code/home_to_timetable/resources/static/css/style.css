@@ -4,23 +4,12 @@ main {
 }
 
 .logo-image {
-width: 25%;
-max-width: 120px;
-min-width: 60px;
-height: auto;
-display: block;
-    padding: 8px;
-}
-
-.bottom-btn {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-
-    background: #00843d;
-    color: white;
-    padding: 10px;
+    width: 25%;
+    max-width: 120px;
+    min-width: 60px;
+    height: auto;
+    display: block;
+    padding: 0px; /*The padding needs to be low so the logo can fit in the top left corner*/
 }
 
 /* navigation bar */
@@ -28,12 +17,28 @@ display: block;
     position: fixed;
     top: 0;
     left: 0;
-    width: 32%;
-    height: 7%;
+    width: 32%; /*This still needs to be looked at because the phone viewing cuts the logo off*/
+    height: 9%;
+    font-family: inherit; /* The text on the buttons should also be affected by accessible mode */
+    font-size: inherit;
 
     background: #515569;
     color: white;
-    padding: 10px;
+    padding: 0px;
+}
+
+.body-btn {
+    display: inline-block;
+    width: 200px;
+    padding: 12px 20px;
+
+    background-color: #003366;
+    color: white;
+
+    text-align: center;
+    text-decoration: none;
+
+    border-radius: 8px;
 }
 
 /* toggles */
@@ -55,6 +60,6 @@ html.accessible-mode {
 }
 
 html.default-mode {
-    font-family: revert;
+    font-family: Verdana;
     font-size: revert;
 }
