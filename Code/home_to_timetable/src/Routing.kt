@@ -11,9 +11,19 @@ fun Application.configureRouting() {
         staticResources("/static", "static")
 
         get("/") {
+
+            val reminderActivities = reminders.mapNotNull { reminder ->
+                activities.find { activity ->
+                    activity.id == reminder.activityId
+                }
+            }
+
             call.respond(
                 PebbleContent(
-                    "home.peb", emptyMap()
+                    "home.peb",
+                    mapOf(
+                        "reminders" to reminderActivities
+                    )
                 )
             )
         }
@@ -104,6 +114,39 @@ post("/timetable/delete") {
     }
 }
 
+post("/reminder/add") {
+
+    val parameters = call.receiveParameters()
+    val id = parameters["id"]
+
+    if (id != null) {
+
+        // Avoid duplicates
+        if (reminders.none { it.activityId == id }) {
+            reminders.add(Reminder(id))
+        }
+
+        val activity = activities.find { it.id == id }
+
+        if (activity != null) {
+            call.respondRedirect("/timetable?day=${activity.day}")
+            return@post
+        }
+    }
+
+    call.respondRedirect("/timetable")
+}
+
+post("/reminder/remove") {
+
+    val parameters = call.receiveParameters()
+
+    val id = parameters["id"]
+
+    reminders.removeIf { it.activityId == id }
+
+    call.respondRedirect("/")
+}
 
         get("/settings") {
             call.respond(
