@@ -37,7 +37,7 @@
             <th scope="col">Activity</th>
             <th scope="col">Category</th>
             <th scope="col">Location</th>
-            <th scope="col">Action</th>
+            <th scope="col">Actions</th>
         </tr>
 
         {% for activity in activities %}
@@ -50,6 +50,12 @@
 
             <!-- Delete the selected activity -->
             <td>
+
+                <form action="/reminder/add" method="post">
+                    <input type="hidden" name="id" value="{{ activity.id }}">
+                    <button type="submit">Remind Me</button>
+                </form>
+
                 <form action="/timetable/delete" method="post">
                     <input type="hidden" name="id" value="{{ activity.id }}">
                     <button type="submit">Delete</button>
@@ -82,9 +88,18 @@
                 {{ activity.location }}
             </p>
 
+            <form action="/reminder/add" method="post">
+                <input type="hidden" name="id" value="{{ activity.id }}">
+                <button type="submit" class="body-btn">
+                    Remind Me
+                </button>
+            </form>
+
             <form action="/timetable/delete" method="post">
-                    <input type="hidden" name="id" value="{{ activity.id }}">
-                    <button type="submit" class="body-btn">Delete</button>
+                <input type="hidden" name="id" value="{{ activity.id }}">
+                <button type="submit" class="body-btn">
+                    Delete
+                </button>
             </form>
 
         </div>
