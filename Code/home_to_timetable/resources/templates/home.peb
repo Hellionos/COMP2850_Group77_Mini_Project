@@ -30,4 +30,46 @@ class="body-btn">
 Outlook
 </a>
 
+<h2>My Reminders</h2>
+
+{% for activity in reminders %}
+
+<div class="activity-card">
+
+    <h3>{{ activity.name }}</h3>
+
+    <p>{{ activity.day }}</p>
+
+    <p>{{ activity.startTime }}</p>
+
+    <p>{{ activity.location }}</p>
+
+    <div class="desktop-view">
+    <form action="/reminder/remove" method="post">
+        <input type="hidden"
+            name="id"
+            value="{{ activity.id }}">
+        <button type="submit">
+            Remove Reminder
+        </button>
+    </form>
+    </div>
+    <div class="mobile-view">
+    <form action="/reminder/remove" method="post">
+        <input type="hidden"
+            name="id"
+            value="{{ activity.id }}">
+        <button type="submit" class="body-btn">
+            Remove Reminder
+        </button>
+    </div>
+
+</div>
+
+{% else %}
+
+<p>No reminders set.</p>
+
+{% endfor %}
+
 {% endblock %}
