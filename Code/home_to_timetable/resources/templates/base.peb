@@ -26,7 +26,7 @@
 
 <nav>
 <form action="/" method="get">
-    <button type="submit" class="top-btn logo-btn"><img src="static/images/unileedslogo.jpg" alt="UniLeeds App Logo" class="logo-image"></button>
+    <button type="submit" class="top-btn logo-btn"><img src="/static/images/unileedslogo.jpg" alt="UniLeeds App Logo" class="logo-image"></button>
     </form>
     {% block home_nav %}
 <form action="/" method="get">
