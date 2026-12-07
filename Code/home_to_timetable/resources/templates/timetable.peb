@@ -173,14 +173,14 @@
         <button type="submit" class="bottom-btn">Go back to homepage</button>
     </form>
 
-    <button type="button" class="bottom-btn">Check In</button>
+    
     </div>
     <div class="mobile-view">
     <form action="/" method="get">
         <button type="submit" class="body-btn">Go back to homepage</button>
     </form>
 
-    <button type="button" class="body-btn">Check In</button>
+    
     </div>
 
 </div>
