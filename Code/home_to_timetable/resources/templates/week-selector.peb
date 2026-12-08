@@ -1,5 +1,5 @@
 {% extends "base.peb" %}
-{% block title %}week selector{% endblock %}
+{% block title %}Week Selector{% endblock %}
 {% block main %}
 <head>
   <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
@@ -57,7 +57,7 @@
   <input type="hidden" name="semester" value="{{ semester }}">
   <input type="hidden" name="week" value="{{ week }}">
   <input type="hidden" name="day" value="Monday">
-  <button type="submit"class="std-btn">Switch to day view</button>
+  <button type="submit"class="std-btn">Switch To Day View</button>
 </form>
 </div>
 
