@@ -35,7 +35,7 @@
         <form action="/week-selector" method="get">
           <input type="hidden" name="semester" value="{{ semester }}">
           <input type="hidden" name="week" value="{{ week }}">
-          <button type="submit">Switch to week view</button>
+          <button type="submit" class="std-btn">Switch To Week view</button>
         </form>
     </div>
 
@@ -43,7 +43,7 @@
         <form action="/week-selector" method="get">
           <input type="hidden" name="semester" value="{{ semester }}">
           <input type="hidden" name="week" value="{{ week }}">
-          <button type="submit">Switch to week view</button>
+          <button type="submit" class="std-btn">Switch To Week View</button>
         </form>
     </div>
 
