@@ -13,9 +13,9 @@
     <p>Manage your studies, work and personal life.</p>
 
     <form action="/timetable" method="get">
-        <label for="day">Select a day:</label>
+        <label for="day" class="std-btn">Select a day:</label>
 
-        <select id="day" name="day">
+        <select id="day" name="day" class="std-btn">
             <option value="Monday" {% if day == "Monday" %}selected{% endif %}>Monday</option>
             <option value="Tuesday" {% if day == "Tuesday" %}selected{% endif %}>Tuesday</option>
             <option value="Wednesday" {% if day == "Wednesday" %}selected{% endif %}>Wednesday</option>
@@ -25,7 +25,7 @@
             <option value="Sunday" {% if day == "Sunday" %}selected{% endif %}>Sunday</option>
         </select>
 
-        <button type="submit">View Schedule</button>
+        <button type="submit" class="std-btn">View Schedule</button>
     </form>
 
     <h2>{{ day }}</h2>
@@ -53,12 +53,12 @@
 
                 <form action="/reminder/add" method="post">
                     <input type="hidden" name="id" value="{{ activity.id }}">
-                    <button type="submit">Remind Me</button>
+                    <button type="submit" class="std-btn">Remind Me</button>
                 </form>
 
                 <form action="/timetable/delete" method="post">
                     <input type="hidden" name="id" value="{{ activity.id }}">
-                    <button type="submit">Delete</button>
+                    <button type="submit" class="std-btn">Delete</button>
                 </form>
             </td>
         </tr>
@@ -117,7 +117,7 @@
 <form action="/timetable/add" method="post">
 
     <label for="activityDay">Day:</label>
-    <select id="activityDay" name="day">
+    <select id="activityDay" name="day" class="std-btn">
         <option value="Monday">Monday</option>
         <option value="Tuesday">Tuesday</option>
         <option value="Wednesday">Wednesday</option>
@@ -144,7 +144,7 @@
 
     <p>
         <label for="category">Category:</label>
-        <select id="category" name="category">
+        <select id="category" name="category" class="std-btn">
             <option value="Lecture">Lecture</option>
             <option value="Lab">Lab</option>
             <option value="Work">Work</option>
@@ -160,7 +160,7 @@
         <input type="text" id="location" name="location">
     </p>
     <div class="desktop-view">
-    <button type="submit">Add Activity</button>
+    <button type="submit" class="std-btn">Add Activity</button>
     </div>
     <div class="mobile-view">
     <button type="submit" class="body-btn">Add Activity</button>
@@ -170,17 +170,14 @@
 
     <div class="desktop-view">
     <form action="/" method="get">
-        <button type="submit" class="bottom-btn">Go back to homepage</button>
+        <button type="submit" class="bottom-btn std-btn">Go back to homepage</button>
     </form>
-
-    
     </div>
+
     <div class="mobile-view">
     <form action="/" method="get">
         <button type="submit" class="body-btn">Go back to homepage</button>
     </form>
-
-    
     </div>
 
 </div>
