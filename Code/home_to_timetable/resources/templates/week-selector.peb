@@ -1,5 +1,12 @@
 {% extends "base.peb" %}
 {% block title %}Week Selector{% endblock %}
+
+{% block timetable_nav %}
+<form action="/week-selector" method="get">
+    <button type="submit" class="top-btn timetable-btn" aria-current="page">Timetable</button>
+</form>
+{% endblock %}
+
 {% block main %}
 <head>
   <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
