@@ -163,6 +163,10 @@
 
 <form action="/timetable/add" method="post">
     <input type="hidden" name="view" value="day">
+
+    <!-- Preserve the selected semester and week -->
+    <input type="hidden" name="semester" value="{{ semester }}">
+    <input type="hidden" name="week" value="{{ week }}">
     <label for="activityDay">Day:</label>
     <select id="activityDay" name="day" class="std-btn">
         <option value="Monday">Monday</option>
