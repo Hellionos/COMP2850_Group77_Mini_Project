@@ -106,7 +106,26 @@ main {
     font-size: inherit;
 
     border-radius: 8px;
-}
+    }
+
+    .logo-btn {
+    display: none;
+    }
+
+    .home-btn {
+    left: 0%;
+    width: 33.333%;
+    }
+
+    .timetable-btn {
+        left: 33.333%;
+        width: 33.333%;
+    }
+
+    .settings-btn {
+        left: 66.666%;
+        width: 33.333%;
+    }
 }
 
 
