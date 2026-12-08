@@ -60,9 +60,17 @@ main {
     text-align: center;
     text-decoration: none;
 
+    font-family: inherit;
+    font-size: inherit;
+
     border-radius: 8px;
 }
 
+
+.std-btn { /* This is used to make every button get effected by the accessibility option*/
+    font-family: inherit;
+    font-size: inherit;
+}
 
 .desktop-view {
     display: block;
@@ -81,7 +89,45 @@ main {
     .mobile-view {
         display: block;
     }
+
+    .body-btn {  /*Want to make sure the button on the homepage are always stacked vertically on mobile view */
+    display: flex;
+    width: 200px;
+    padding: 12px 20px;
+    flex-direction: column;
+
+    background-color: #003366;
+    color: white;
+
+    text-align: center;
+    text-decoration: none;
+
+    font-family: inherit;
+    font-size: inherit;
+
+    border-radius: 8px;
+    }
+
+    .logo-btn {
+    display: none;
+    }
+
+    .home-btn {
+    left: 0%;
+    width: 33.333%;
+    }
+
+    .timetable-btn {
+        left: 33.333%;
+        width: 33.333%;
+    }
+
+    .settings-btn {
+        left: 66.666%;
+        width: 33.333%;
+    }
 }
+
 
 
 /* toggles */

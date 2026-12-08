@@ -49,8 +49,8 @@ Outlook
         <input type="hidden"
             name="id"
             value="{{ activity.id }}">
-        <button type="submit">
-            Remove reminder
+        <button type="submit" class="std-btn">
+            Remove Reminder
         </button>
     </form>
     </div>
