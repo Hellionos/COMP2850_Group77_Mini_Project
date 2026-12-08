@@ -34,7 +34,7 @@
     </form>
     {% endblock %}
     {% block timetable_nav %}
-<form action="/timetable" method="get">
+<form action="/week-selector" method="get">
     <button type="submit" class="top-btn timetable-btn">Timetable</button>
     </form>
     {% endblock %}

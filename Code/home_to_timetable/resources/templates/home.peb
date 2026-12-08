@@ -30,7 +30,7 @@ class="body-btn">
 Outlook
 </a>
 
-<h2>My Reminders</h2>
+<h2>My reminders</h2>
 
 {% for activity in reminders %}
 
@@ -38,7 +38,7 @@ Outlook
 
     <h3>{{ activity.name }}</h3>
 
-    <p>{{ activity.day }}</p>
+    <p>{{ activity.semester }} {{ activity.week }} {{ activity.day }}</p>
 
     <p>{{ activity.startTime }}</p>
 
