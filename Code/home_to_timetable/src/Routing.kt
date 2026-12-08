@@ -30,15 +30,19 @@ fun Application.configureRouting() {
 
         get("/timetable") {
             val day = call.request.queryParameters["day"] ?: "Monday"
+            val semester=call.request.queryParameters["semester"] ?:"s1"
+            val week=call.request.queryParameters["week"] ?:"week1"
 
             val selectedActivities = activities
-                .filter { it.day == day }
+                .filter { it.semester==semester && it.week==week && it.day == day }
                 .sortedBy { it.startTime }
 
             call.respond(
                 PebbleContent(
                     "timetable.peb",
                     mapOf(
+                        "semester" to semester,
+                        "week" to week,
                         "day" to day,
                         "activities" to selectedActivities
                     )
@@ -46,10 +50,28 @@ fun Application.configureRouting() {
             )
         }
 
+        get("/week-selector") {
+            val semester=call.request.queryParameters["semester"] ?:"s1"
+            val week=call.request.queryParameters["week"] ?:"week1"
+            val selectedActivities = activities.filter { it.semester==semester && it.week==week }.sortedBy { it.startTime }
+            val table=mapOf(
+                "semester" to semester,
+                "week" to week,
+                "activities" to selectedActivities
+            )
+
+            call.respond(
+                PebbleContent("week-selector.peb", table)
+            )
+        }
+
         //Add a new activity
         post("/timetable/add") {
             val parameters = call.receiveParameters()
 
+            val semester = parameters["semester"] ?: "s1"
+            val week = parameters["week"] ?: "week1"
+            val view = parameters["view"] ?: "week"
             val day = parameters["day"] ?: ""
             val startTime = parameters["startTime"] ?: ""
             val endTime = parameters["endTime"] ?: ""
@@ -61,15 +83,25 @@ fun Application.configureRouting() {
             if (startTime >= endTime) {
                 // Get existing activities for the selected day
                 val selectedActivities = activities
-                    .filter { it.day == day }
+                    .filter {it.semester==semester && it.week==week && (view=="week" || it.day == day) }
                     .sortedBy { it.startTime }
+
+            //Check if we are in week view or day view
+            val viewmode = if(view=="week") {
+                "week-selector.peb"
+            }
+            else {
+                "timetable.peb"
+            }
 
             // Render the timetable with an error message
              call.respond(
                 PebbleContent(
-                    "timetable.peb",
+                    viewmode,
                     mapOf(
-                         "day" to day,
+                        "semester" to semester,
+                        "week" to week,
+                        "day" to day,
                          "activities" to selectedActivities,
                           "error" to "End time must be later than start time."
                     )
@@ -81,6 +113,8 @@ fun Application.configureRouting() {
             
 
             val newActivity = Activity(
+                semester,
+                week,
                 day,
                 startTime,
                 endTime,
@@ -91,7 +125,13 @@ fun Application.configureRouting() {
 
             activities.add(newActivity)
 
-            call.respondRedirect("/timetable?day=$day")
+            //Check if we are in week view or day view
+            if(view=="week") {
+                call.respondRedirect("/week-selector?semester=$semester&week=$week")
+            }
+            else {
+            call.respondRedirect("/timetable?semester=$semester&week=$week&day=$day")
+            }
         }
 
         
@@ -99,6 +139,7 @@ fun Application.configureRouting() {
 post("/timetable/delete") {
     val parameters = call.receiveParameters()
     val id = parameters["id"]
+    val view = parameters["view"] ?: "week"
 
     // Find the activity with the matching ID
     val activity = activities.find { it.id == id }
@@ -107,10 +148,16 @@ post("/timetable/delete") {
         // Remove the selected activity
         activities.remove(activity)
 
-        // Return to the selected day's timetable
-        call.respondRedirect("/timetable?day=${activity.day}")
-    } else {
-        call.respondRedirect("/timetable")
+        // Return to the selected day's timetable ~edit: checks first if in week or day view
+        if(view=="week") {
+            call.respondRedirect("/week-selector?semester=${activity.semester}&week=${activity.week}")
+        }
+        else {
+            call.respondRedirect("/timetable?semester=${activity.semester}&week=${activity.week}&day=${activity.day}")
+        }
+    }
+    else {
+        call.respondRedirect("/week-selector")
     }
 }
 
@@ -118,6 +165,7 @@ post("/reminder/add") {
 
     val parameters = call.receiveParameters()
     val id = parameters["id"]
+    val view = parameters["view"] ?: "week"
 
     if (id != null) {
 
@@ -129,12 +177,17 @@ post("/reminder/add") {
         val activity = activities.find { it.id == id }
 
         if (activity != null) {
-            call.respondRedirect("/timetable?day=${activity.day}")
+            if(view=="week") {
+                call.respondRedirect("/week-selector?semester=${activity.semester}&week=${activity.week}")
+            }
+            else {
+                call.respondRedirect("/timetable?semester=${activity.semester}&week=${activity.week}&day=${activity.day}")
+            }
             return@post
         }
     }
 
-    call.respondRedirect("/timetable")
+    call.respondRedirect("/week-selector")
 }
 
 post("/reminder/remove") {

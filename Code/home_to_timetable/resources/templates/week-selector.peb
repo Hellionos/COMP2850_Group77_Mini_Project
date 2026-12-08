@@ -10,27 +10,27 @@
 <p>Manage your studies, work and personal life.</p>
 
 <form action="/week-selector" method="get">
-<input type="radio" name="semester" value="s1"
-      {% if semester == "s1" %}checked{% endif %}>
+<input type="radio" id="semester1" name="semester" value="s1"
+      {% if semester=="s1" %}checked{% endif %}>
   <label>Semester 1</label>
 
   <select id="s1" name="week">
       {% for i in 1..11 %}
           <option value="week{{ i }}"
-              {% if week == "week" ~ i %}selected{% endif %}>
+              {% if semester=="s1" and week=="week" ~ i %}selected{% endif %}>
               Week {{ i }}
           </option>
       {% endfor %}
   </select>
 
-  <input type="radio" name="semester" value="s2"
-      {% if semester == "s2" %}checked{% endif %}>
+  <input type="radio" id="semester2" name="semester" value="s2"
+      {% if semester=="s2" %}checked{% endif %}>
   <label>Semester 2</label>
 
-  <select id="s2" name="week">
+  <select id="s2" name="week" disabled>
       {% for i in 1..11 %}
           <option value="week{{ i }}"
-              {% if week == "week" ~ i %}selected{% endif %}>
+              {% if semester=="s2" and week=="week" ~ i %}selected{% endif %}>
               Week {{ i }}
           </option>
       {% endfor %}
@@ -38,7 +38,7 @@
 
   <br>
 
-  <button type="submit">view week</button>
+  <button type="submit">View week</button>
 
 </form>
 
@@ -48,7 +48,7 @@
   <input type="hidden" name="semester" value="{{ semester }}">
   <input type="hidden" name="week" value="{{ week }}">
   <input type="hidden" name="day" value="Monday">
-  <button type="submit">switch to day view</button>
+  <button type="submit">Switch to day view</button>
 </form>
 </div>
 
@@ -57,7 +57,7 @@
   <input type="hidden" name="semester" value="{{ semester }}">
   <input type="hidden" name="week" value="{{ week }}">
   <input type="hidden" name="day" value="Monday">
-  <button type="submit">switch to day view</button>
+  <button type="submit">Switch to day view</button>
 </form>
 </div>
 
@@ -65,87 +65,111 @@
 <h2>{{ semester }} - {{ week }}</h2>
   {% for day in ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"] %}
 
+    <!--this counter is to see if a day has any activity-->
+  {% set daycounter=0 %}
+  {% for activity in activities %}
+      {% if activity.day==day %}
+          {% set daycounter = daycounter+1 %}
+      {% endif %}
+  {% endfor %}
+
+
   <h2>{{ day }}</h2>
   <div class="desktop-view">
-  <table>
+    <!--this if loop checks if a day has any activity-->
+    <!--if it does not, it will not display the <tr>...</tr>-->
+    <!--and only show "No activities scheduled."  for a given day-->
+  {% if daycounter>0 %}
+    <table>
+      <tr>
+          <th scope="col">Start Time</th>
+          <th scope="col">End Time</th>
+          <th scope="col">Activity</th>
+          <th scope="col">Category</th>
+          <th scope="col">Location</th>
+          <th scope="col">Actions</th>
+      </tr>
+
+      {% for activity in activities %}
+          {% if activity.day==day %}
+              <tr>
+                  <td>{{ activity.startTime }}</td>
+                  <td>{{ activity.endTime }}</td>
+                  <td>{{ activity.name }}</td>
+                  <td>{{ activity.category }}</td>
+                  <td>{{ activity.location }}</td>
+
+                  <td>
+                        <!-- Remind the selected activity -->
+                      <form action="/reminder/add" method="post">
+                          <input type="hidden" name="view" value="week">
+                          <input type="hidden" name="id" value="{{ activity.id }}">
+                          <button type="submit">Remind me</button>
+                      </form>
+
+                        <!-- Delete the selected activity -->
+                      <form action="/timetable/delete" method="post">
+                          <input type="hidden" name="view" value="week">
+                          <input type="hidden" name="id" value="{{ activity.id }}">
+                          <button type="submit">Delete</button>
+                      </form>
+                  </td>
+              </tr>
+          {% endif %}
+      {% endfor %}
+    </table>
+  {% else %}
     <tr>
-        <th scope="col">Start Time</th>
-        <th scope="col">End Time</th>
-        <th scope="col">Activity</th>
-        <th scope="col">Category</th>
-        <th scope="col">Location</th>
-        <th scope="col">Actions</th>
+        <td colspan="6">No activities scheduled.</td>
     </tr>
-
-    {% for activity in activities %}
-        {% if activity.day==day %}
-            <tr>
-                <td>{{ activity.startTime }}</td>
-                <td>{{ activity.endTime }}</td>
-                <td>{{ activity.name }}</td>
-                <td>{{ activity.category }}</td>
-                <td>{{ activity.location }}</td>
-
-                <td>
-                      <!-- Remind the selected activity -->
-                    <form action="/reminder/add" method="post">
-                        <input type="hidden" name="view" value="week">
-                        <input type="hidden" name="id" value="{{ activity.id }}">
-                        <button type="submit">Remind Me</button>
-                    </form>
-
-                      <!-- Delete the selected activity -->
-                    <form action="/timetable/delete" method="post">
-                        <input type="hidden" name="view" value="week">
-                        <input type="hidden" name="id" value="{{ activity.id }}">
-                        <button type="submit">Delete</button>
-                    </form>
-                </td>
-            </tr>
-              {% else %}
-            <tr>
-                <td colspan="6">No activities scheduled.</td>
-            </tr>
-              {% endfor %}
-  </table>
+  {% endif %}
   </div>
 
-<!-- Mobile cards -->
-<div class="mobile-view">
-    {% for activity in activities %}
-    <div class="activity-card">
-        <h3>{{ activity.name }}</h3>
+    <!-- Mobile cards -->
+  <div class="mobile-view">
+  {% if daycounter>0 %}
+      {% for activity in activities %}
+          {% if activity.day==day %}
+            <div class="activity-card">
+                <h3>{{ activity.name }}</h3>
 
-        <p><strong>Time:</strong>
-            {{ activity.startTime }} - {{ activity.endTime }}
-        </p>
+                <p><strong>Time:</strong>
+                    {{ activity.startTime }} - {{ activity.endTime }}
+                </p>
 
-        <p><strong>Category:</strong>
-            {{ activity.category }}
-        </p>
+                <p><strong>Category:</strong>
+                    {{ activity.category }}
+                </p>
 
-        <p><strong>Location:</strong>
-            {{ activity.location }}
-        </p>
+                <p><strong>Location:</strong>
+                    {{ activity.location }}
+                </p>
 
-        <form action="/reminder/add" method="post">
-            <input type="hidden" name="view" value="week">
-            <input type="hidden" name="id" value="{{ activity.id }}">
-            <button type="submit" class="body-btn">
-                Remind Me
-            </button>
-        </form>
+                <form action="/reminder/add" method="post">
+                    <input type="hidden" name="view" value="week">
+                    <input type="hidden" name="id" value="{{ activity.id }}">
+                    <button type="submit" class="body-btn">
+                        Remind me
+                    </button>
+                </form>
 
-        <form action="/timetable/delete" method="post">
-            <input type="hidden" name="view" value="week">
-            <input type="hidden" name="id" value="{{ activity.id }}">
-            <button type="submit" class="body-btn">
-                Delete
-            </button>
-        </form>
-    </div>
-    {% endfor %}
-</div>
+                <form action="/timetable/delete" method="post">
+                    <input type="hidden" name="view" value="week">
+                    <input type="hidden" name="id" value="{{ activity.id }}">
+                    <button type="submit" class="body-btn">
+                        Delete
+                    </button>
+                </form>
+            </div>
+          {% endif %}
+      {% endfor %}
+  {% else %}
+    <tr>
+        <td colspan="6">No activities scheduled.</td>
+    </tr>
+  {% endif %}
+  </div>
+  {% endfor %}
 
 <h2>Add a new activity</h2>
   <!-- Display the validation error if one exists -->
@@ -205,10 +229,10 @@
     </p>
 
     <div class="desktop-view">
-        <button type="submit">Add Activity</button>
+        <button type="submit">Add activity</button>
     </div>
     <div class="mobile-view">
-        <button type="submit" class="body-btn">Add Activity</button>
+        <button type="submit" class="body-btn">Add activity</button>
     </div>
 </form>
 
@@ -218,7 +242,7 @@
 </form>
 </div>
 
-<div class=""mobile-view>
+<div class="mobile-view">
 <form action="/" method="get">
     <button type="submit" class="bottom-btn">Go back to homepage</button>
 </form>

@@ -1,5 +1,7 @@
 import java.util.UUID
 data class Activity(
+    val semester: String,
+    val week: String,
     val day: String,
     val startTime: String,
     val endTime: String,
