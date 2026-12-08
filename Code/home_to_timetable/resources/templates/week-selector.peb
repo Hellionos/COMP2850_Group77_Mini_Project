@@ -104,14 +104,14 @@
                       <form action="/reminder/add" method="post">
                           <input type="hidden" name="view" value="week">
                           <input type="hidden" name="id" value="{{ activity.id }}">
-                          <button type="submit">Remind me</button>
+                          <button type="submit" class="std-btn">Remind me</button>
                       </form>
 
                         <!-- Delete the selected activity -->
                       <form action="/timetable/delete" method="post">
                           <input type="hidden" name="view" value="week">
                           <input type="hidden" name="id" value="{{ activity.id }}">
-                          <button type="submit">Delete</button>
+                          <button type="submit" class="std-btn">Delete</button>
                       </form>
                   </td>
               </tr>
