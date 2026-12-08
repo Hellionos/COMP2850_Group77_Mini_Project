@@ -14,7 +14,7 @@
       {% if semester=="s1" %}checked{% endif %}>
   <label>Semester 1</label>
 
-  <select id="s1" name="week">
+  <select id="s1" name="week" class="std-btn">
       {% for i in 1..11 %}
           <option value="week{{ i }}"
               {% if semester=="s1" and week=="week" ~ i %}selected{% endif %}>
@@ -27,7 +27,7 @@
       {% if semester=="s2" %}checked{% endif %}>
   <label>Semester 2</label>
 
-  <select id="s2" name="week" disabled>
+  <select id="s2" name="week" class="std-btn" disabled>
       {% for i in 1..11 %}
           <option value="week{{ i }}"
               {% if semester=="s2" and week=="week" ~ i %}selected{% endif %}>
@@ -38,7 +38,7 @@
 
   <br>
 
-  <button type="submit">View week</button>
+  <button type="submit" class="std-btn">View Week</button>
 
 </form>
 
@@ -48,7 +48,7 @@
   <input type="hidden" name="semester" value="{{ semester }}">
   <input type="hidden" name="week" value="{{ week }}">
   <input type="hidden" name="day" value="Monday">
-  <button type="submit">Switch to day view</button>
+  <button type="submit" class="std-btn">Switch To Day View</button>
 </form>
 </div>
 
@@ -57,7 +57,7 @@
   <input type="hidden" name="semester" value="{{ semester }}">
   <input type="hidden" name="week" value="{{ week }}">
   <input type="hidden" name="day" value="Monday">
-  <button type="submit">Switch to day view</button>
+  <button type="submit"class="std-btn">Switch to day view</button>
 </form>
 </div>
 
@@ -184,7 +184,7 @@
 
     <p>
         <label for="activityDay">Day:</label>
-        <select id="activityDay" name="day">
+        <select id="activityDay" name="day" class="std-btn">
             <option value="Monday">Monday</option>
             <option value="Tuesday">Tuesday</option>
             <option value="Wednesday">Wednesday</option>
@@ -212,7 +212,7 @@
 
     <p>
         <label for="category">Category:</label>
-        <select id="category" name="category">
+        <select id="category" name="category" class="std-btn">
             <option value="Lecture">Lecture</option>
             <option value="Lab">Lab</option>
             <option value="Work">Work</option>
@@ -229,22 +229,22 @@
     </p>
 
     <div class="desktop-view">
-        <button type="submit">Add activity</button>
+        <button type="submit" class="std-btn">Add Activity</button>
     </div>
     <div class="mobile-view">
-        <button type="submit" class="body-btn">Add activity</button>
+        <button type="submit" class="body-btn">Add Activity</button>
     </div>
 </form>
 
 <div class="desktop-view">
 <form action="/" method="get">
-    <button type="submit" class="bottom-btn">Go back to homepage</button>
+    <button type="submit" class="bottom-btn std-btn">Go Back To Homepage</button>
 </form>
 </div>
 
 <div class="mobile-view">
 <form action="/" method="get">
-    <button type="submit" class="bottom-btn">Go back to homepage</button>
+    <button type="submit" class="bottom-btn body-btn">Go Back To Homepage</button>
 </form>
 </div>
 {% endblock %}
