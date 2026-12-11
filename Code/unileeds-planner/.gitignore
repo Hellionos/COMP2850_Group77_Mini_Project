@@ -1,7 +1,0 @@
-build/
-.gradle/
-.amper/
-.idea/
-.DS_Store
-.env
-*.log
